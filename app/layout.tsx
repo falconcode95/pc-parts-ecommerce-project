@@ -1,3 +1,5 @@
+"use client";
+
 import type { Metadata } from "next";
 // import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
@@ -12,10 +14,10 @@ import "./globals.css";
 //   subsets: ["latin"],
 // });
 
-export const metadata: Metadata = {
-  title: "PC PARTS",
-  description: "Only place you need for all your PC building needs. We have all the parts you need to build your dream PC.",
-};
+// export const metadata: Metadata = {
+//   title: "PC PARTS",
+//   description: "Only place you need for all your PC building needs. We have all the parts you need to build your dream PC.",
+// };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (

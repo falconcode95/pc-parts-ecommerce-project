@@ -23,7 +23,7 @@ export default function Types({category}: {category: CategoryType}) {
             { brandAndTypes[category] && brandAndTypes[category].length > 0 && brandAndTypes[category].map((type, index) => {
                 return (
                     <span key={index}>
-                        <input type="radio" name={type} value={type} id={type} />
+                        <input type="radio" required name="type" value={type} id={type} />
                         <label className="ml-2" htmlFor={type}>{type}</label>
                     </span>
                 )
